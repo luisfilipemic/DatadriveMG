@@ -1,4 +1,5 @@
 # Bibliotecas
+# Bancada Motor gerador
 from scipy import signal as sg
 import matplotlib.pyplot as plt
 import numpy as np
